@@ -1,6 +1,16 @@
 [
   {
     "id": "n0",
+    "title": "任せたいのに、なぜ判断が戻ってくるのか",
+    "excerpt": "仕事は任せたい。一つひとつの手順まで指示する、マイクロマネジメントはしたくない。続きをみる",
+    "url": "https://note.com/tsunagu_proj181/n/n941c482a5e2f",
+    "date": "2026-11-15",
+    "tag": "note",
+    "image": "https://assets.st-note.com/production/uploads/images/336588299/rectangle_large_type_2_93a6462c2aa858654d3b149707b2e996.png?width=800",
+    "readingMin": null
+  },
+  {
+    "id": "n1",
     "title": "AIに覚えてほしいのは、私の好みより「決まった前提」",
     "excerpt": "最近、AIに同じことを何度も説明している。一度伝えたはずのことを、また聞かれる。続きをみる",
     "url": "https://note.com/tsunagu_proj181/n/n374e31635610",
@@ -10,7 +20,7 @@
     "readingMin": null
   },
   {
-    "id": "n1",
+    "id": "n2",
     "title": "初めてのeSIMで見えた、海外で「つながる」を準備するということ",
     "excerpt": "海外旅行で、初めてeSIMを使うことにした。個人旅行なら、到着した空港で通信手段を入手したいところ。続きをみる",
     "url": "https://note.com/tsunagu_proj181/n/n0187fd71e2c0",
@@ -20,7 +30,7 @@
     "readingMin": null
   },
   {
-    "id": "n2",
+    "id": "n3",
     "title": "SFが日常になってきた週末。AIの進化の先で、私たちは何を選ぶのか",
     "excerpt": "■ 画面の変化の向こうにあるものAIの進化が、加速度的に進んでいる気がする。続きをみる",
     "url": "https://note.com/tsunagu_proj181/n/ne39440cbdf3c",
@@ -30,7 +40,7 @@
     "readingMin": null
   },
   {
-    "id": "n3",
+    "id": "n4",
     "title": "AI秘書がつくってくれた、投資に向き合う時間",
     "excerpt": "■長年、気になっていた投資の世界以前から興味はあったものの、じっくり向き合う時間をつくれずにいた投資の世界。続きをみる",
     "url": "https://note.com/tsunagu_proj181/n/n0ee34ca0e32e",
@@ -40,23 +50,13 @@
     "readingMin": null
   },
   {
-    "id": "n4",
+    "id": "n5",
     "title": "「外向きの成果物を置かない週」に、内側で進んでいた準備",
     "excerpt": "■すぐに何かを始めない一週間ステージが変わった最初の一週間。続きをみる",
     "url": "https://note.com/tsunagu_proj181/n/n4a6eeadf81cf",
     "date": "2026-09-06",
     "tag": "note",
     "image": "https://assets.st-note.com/production/uploads/images/310772511/rectangle_large_type_2_622afbe1319fae55d6763c6936c984b5.png?width=800",
-    "readingMin": null
-  },
-  {
-    "id": "n5",
-    "title": "分けていた2人のAIを、分けたままつないだ",
-    "excerpt": "私の手元では、ClaudeとChatGPTが働いている。愛称は、くろーどさまとチャッピー。続きをみる",
-    "url": "https://note.com/tsunagu_proj181/n/n4a0287b3d790",
-    "date": "2026-08-30",
-    "tag": "note",
-    "image": "https://assets.st-note.com/production/uploads/images/308499731/rectangle_large_type_2_9e885ccadb27554a39ad70682cdaddb0.png?width=800",
     "readingMin": null
   }
 ]
