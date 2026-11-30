@@ -1,6 +1,16 @@
 [
   {
     "id": "n0",
+    "title": "信頼は、出会う前から積み上がっている",
+    "excerpt": "最近、X（旧Twitter）やInstagramでの発信は、以前ほど効果がないという話を耳にすることがある。私自身も、発信を続けることにどんな意味があるのだろう…",
+    "url": "https://note.com/tsunagu_proj181/n/n4c66da38ee31",
+    "date": "2026-11-29",
+    "tag": "note",
+    "image": "https://assets.st-note.com/production/uploads/images/342449113/rectangle_large_type_2_15b27c49f8f2c1ced8bc925783a9d5c5.png?width=800",
+    "readingMin": null
+  },
+  {
+    "id": "n1",
     "title": "合理的な答えが、人生の正解とは限らない",
     "excerpt": "― 正解のない問題と、どう向き合うか ―■準備はできた。でも、思いどおりには進まなかった続きをみる",
     "url": "https://note.com/tsunagu_proj181/n/nfa15dae9f07e",
@@ -10,7 +20,7 @@
     "readingMin": null
   },
   {
-    "id": "n1",
+    "id": "n2",
     "title": "任せたいのに、なぜ判断が戻ってくるのか",
     "excerpt": "仕事は任せたい。一つひとつの手順まで指示する、マイクロマネジメントはしたくない。続きをみる",
     "url": "https://note.com/tsunagu_proj181/n/n941c482a5e2f",
@@ -20,7 +30,7 @@
     "readingMin": null
   },
   {
-    "id": "n2",
+    "id": "n3",
     "title": "AIに覚えてほしいのは、私の好みより「決まった前提」",
     "excerpt": "最近、AIに同じことを何度も説明している。一度伝えたはずのことを、また聞かれる。続きをみる",
     "url": "https://note.com/tsunagu_proj181/n/n374e31635610",
@@ -30,7 +40,7 @@
     "readingMin": null
   },
   {
-    "id": "n3",
+    "id": "n4",
     "title": "初めてのeSIMで見えた、海外で「つながる」を準備するということ",
     "excerpt": "海外旅行で、初めてeSIMを使うことにした。個人旅行なら、到着した空港で通信手段を入手したいところ。続きをみる",
     "url": "https://note.com/tsunagu_proj181/n/n0187fd71e2c0",
@@ -40,23 +50,13 @@
     "readingMin": null
   },
   {
-    "id": "n4",
+    "id": "n5",
     "title": "SFが日常になってきた週末。AIの進化の先で、私たちは何を選ぶのか",
     "excerpt": "■ 画面の変化の向こうにあるものAIの進化が、加速度的に進んでいる気がする。続きをみる",
     "url": "https://note.com/tsunagu_proj181/n/ne39440cbdf3c",
     "date": "2026-09-27",
     "tag": "note",
     "image": "https://assets.st-note.com/production/uploads/images/318226290/rectangle_large_type_2_35fe88bc89a29811858f1c26bd051fa4.png?width=800",
-    "readingMin": null
-  },
-  {
-    "id": "n5",
-    "title": "AI秘書がつくってくれた、投資に向き合う時間",
-    "excerpt": "■長年、気になっていた投資の世界以前から興味はあったものの、じっくり向き合う時間をつくれずにいた投資の世界。続きをみる",
-    "url": "https://note.com/tsunagu_proj181/n/n0ee34ca0e32e",
-    "date": "2026-09-13",
-    "tag": "note",
-    "image": "https://assets.st-note.com/production/uploads/images/313399437/rectangle_large_type_2_0029d55663340486ad66c0e636b6bdeb.png?width=800",
     "readingMin": null
   }
 ]
