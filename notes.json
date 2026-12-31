@@ -1,6 +1,16 @@
 [
   {
     "id": "n0",
+    "title": "コンテキストをためようとしたら、もうためていた",
+    "excerpt": "最近よく見ているYouTuberが、「コンテキストをちゃんとためましょう」と勧めていた。AIを使ううえで、過去の経緯や自分の状況を残しておくことの大切さ。続きを…",
+    "url": "https://note.com/tsunagu_proj181/n/n5092cd040745",
+    "date": "2026-12-30",
+    "tag": "note",
+    "image": "https://assets.st-note.com/production/uploads/images/358501791/rectangle_large_type_2_8779ef23af0da7775fe2fa6de9b57cc4.png?width=800",
+    "readingMin": null
+  },
+  {
+    "id": "n1",
     "title": "相容れないと言われるものを、つないできた",
     "excerpt": "「異動して、最初は企画ってなんだかよくわからなかった」同僚が、そう漏らしたことがある。続きをみる",
     "url": "https://note.com/tsunagu_proj181/n/n964305558fb2",
@@ -10,7 +20,7 @@
     "readingMin": null
   },
   {
-    "id": "n1",
+    "id": "n2",
     "title": "元日から働く、とインドからメールが届いた",
     "excerpt": "12月23日、出張で訪れたインドのメンバーの一人から、メールが届いた。明日から年末まではお休み、元日から働くという連絡。続きをみる",
     "url": "https://note.com/tsunagu_proj181/n/n6ea8b2b14c85",
@@ -20,7 +30,7 @@
     "readingMin": null
   },
   {
-    "id": "n2",
+    "id": "n3",
     "title": "オンラインで会える時代に、現地に出張して感じたこと、見えたこと",
     "excerpt": "先日、仕事でインドを訪れた。普段からオンラインで一緒に仕事をしている現地の仲間たち。続きをみる",
     "url": "https://note.com/tsunagu_proj181/n/n95f9657439f5",
@@ -30,7 +40,7 @@
     "readingMin": null
   },
   {
-    "id": "n3",
+    "id": "n4",
     "title": "信頼は、出会う前から積み上がっている",
     "excerpt": "最近、X（旧Twitter）やInstagramでの発信は、以前ほど効果がないという話を耳にすることがある。私自身も、発信を続けることにどんな意味があるのだろう…",
     "url": "https://note.com/tsunagu_proj181/n/n4c66da38ee31",
@@ -40,23 +50,13 @@
     "readingMin": null
   },
   {
-    "id": "n4",
+    "id": "n5",
     "title": "合理的な答えが、人生の正解とは限らない",
     "excerpt": "― 正解のない問題と、どう向き合うか ―■準備はできた。でも、思いどおりには進まなかった続きをみる",
     "url": "https://note.com/tsunagu_proj181/n/nfa15dae9f07e",
     "date": "2026-11-22",
     "tag": "note",
     "image": "https://assets.st-note.com/production/uploads/images/339150975/rectangle_large_type_2_8b4e3699fc9c821c9a6a3adc36cc5020.png?width=800",
-    "readingMin": null
-  },
-  {
-    "id": "n5",
-    "title": "任せたいのに、なぜ判断が戻ってくるのか",
-    "excerpt": "仕事は任せたい。一つひとつの手順まで指示する、マイクロマネジメントはしたくない。続きをみる",
-    "url": "https://note.com/tsunagu_proj181/n/n941c482a5e2f",
-    "date": "2026-11-15",
-    "tag": "note",
-    "image": "https://assets.st-note.com/production/uploads/images/336588299/rectangle_large_type_2_93a6462c2aa858654d3b149707b2e996.png?width=800",
     "readingMin": null
   }
 ]
